@@ -1,8 +1,8 @@
 # AgentCore
 
-AgentCore is a production-ready AI agent backend built with FastAPI, MongoDB, and Hugging Face Inference. It exposes a single chat endpoint that stores conversation history, tracks tokens, and maintains session-based memory.
+AgentCore is a production-ready AI agent backend built with FastAPI, MongoDB, and Hugging Face Inference. It provides a single chat endpoint that persists conversation history, tracks tokens, and maintains session-based memory.
 
-## Features
+## Highlights
 - Session-based chat memory stored in MongoDB
 - Rate limiting and retry/backoff for LLM calls
 - Clean architecture with clear boundaries
@@ -26,7 +26,7 @@ app/
 ```
 
 ## Quickstart
-Prereqs: Python 3.10+, MongoDB running locally or accessible via URI.
+Prereqs: Python 3.10+, MongoDB running locally or reachable via URI.
 
 1. Create a virtual environment:
 ```bash
@@ -110,6 +110,9 @@ curl -X POST http://localhost:8000/chat \
   -d '{"user_id":"user-123","message":"Tell me a joke"}'
 ```
 
-## Notes
+## Development notes
 - `.env` is ignored by git; keep secrets out of the repo.
-- Add a LICENSE file before publishing publicly.
+- The service expects a reachable MongoDB instance before startup.
+
+## License
+MIT. See [LICENSE](LICENSE).
